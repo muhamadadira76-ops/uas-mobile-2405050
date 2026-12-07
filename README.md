@@ -35,5 +35,6 @@ Data awal contoh dimuat saat pertama kali aplikasi dibuka. Perubahan data tersim
 
 ## Repository pengumpulan
 
-Repository pengumpulan: https://github.com/muhamadadira76-ops/uas-mobile-2405050. APK rilis tersedia sebagai `Rasa-Lokal.apk`, laporan screenshot lima halaman tersedia sebagai `laporan-uas.pdf`.
+Repository pengumpulan: https://github.com/muhamadadira76-ops/uas-mobile-2405050. APK rilis tersedia sebagai `Rasa-Lokal.apk`, laporan screenshot lima halaman tersedia sebagai `laporan-uas.pdf`. Laporan UAS editable Word untuk M. Adira tersedia sebagai `Laporan_UAS_Rasa_Lokal_M_Adira_2405050.docx`.
+
 
